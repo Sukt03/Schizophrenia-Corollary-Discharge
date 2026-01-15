@@ -1,4 +1,3 @@
-# Schizophrenia-Corollary-Discharge
 # EEG Corollary Discharge Analysis in Schizophrenia
 
 ## Overview
